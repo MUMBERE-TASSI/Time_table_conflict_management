@@ -1,0 +1,12 @@
+Django>=5.2,<7.0
+djangorestframework>=3.15
+psycopg[binary]>=3.2
+pandas>=2.2
+openpyxl>=3.1
+python-docx>=1.1
+pypdf>=5.0
+reportlab>=4.2
+ortools>=9.12
+celery>=5.4
+redis>=5.0
+django-cors-headers>=4.6
